@@ -14,6 +14,7 @@ The Clofine Survey looks at things close to home. This repository holds two of i
 | --- | --- | --- | --- |
 | [The Clofine Survey I](https://www.alphaxiv.org/abs/2612.clofine-survey-i-lost-asteroids-impact-risk-list) | [1](data_release_1) | 196 asteroids of NASA's risk list of December 24, 2026 | 112 found, 59 in pictures from before their discovery. 69 possible impacts of 7 asteroids look ruled out in our two calculations |
 | [The Clofine Nebula Survey I](https://www.alphaxiv.org/abs/2612.clofine-nebula-survey-i-oxygen-glows-trail-gd-300) | [2](data_release_2) | Glows of doubly ionized oxygen in the Northern Sky Narrowband Survey, tested with DESI and Sloan spectra | 19 glows near hot stars, 15 of them seen in pictures and spectra. One is a trail behind the fast star GD 300. Stefan Ziegenbalg had listed eight of the 19 before us, this one among them. Hendrik found the trail and one more of the glows independently |
+| The Clofine Nebula Survey II | [3](data_release_3) | All pictures of the Northern Sky Narrowband Survey, and the light around 911 hot stars in DESI and Sloan spectra | 22 more glows, N20 to N41. Among them are oxygen light around the white dwarf GD 246, a small nebula in a triple star and an arc ahead of a fast star. Ten more that we found were already on Stefan Ziegenbalg's list and are credited to him |
 
 Only NASA (CNEOS, Sentry) and ESA (NEOCC) can take an impact off their lists.
 
@@ -23,6 +24,7 @@ Only NASA (CNEOS, Sentry) and ESA (NEOCC) can take an impact off their lists.
 | --- | --- | --- |
 | Data Release 1 | December 26, 2026 | First version |
 | Data Release 2 | December 26, 2026 | The Clofine Nebula Survey I |
+| Data Release 3 | December 27, 2026 | The Clofine Nebula Survey II |
 
 ## Sources
 
@@ -30,4 +32,4 @@ NASA/JPL CNEOS Sentry and Small-Body Database; the Minor Planet Center; the Astr
 
 ## License
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the lists, fits, figures, texts and programs. You may use and share them if you credit the Clofine Survey (Jason Peyton) and link to the paper. The measurements come from public archives and services, which ask for their own credit. Two figures of Data Release 2 are made from pictures of the Northern Sky Narrowband Survey and are under its license, CC BY-NC-SA 4.0.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the lists, fits, figures, texts and programs. You may use and share them if you credit the Clofine Survey (Jason Peyton) and link to the paper. The measurements come from public archives and services, which ask for their own credit. Two figures of Data Release 2 and three of Data Release 3 are made from pictures of the Northern Sky Narrowband Survey and are under its license, CC BY-NC-SA 4.0.

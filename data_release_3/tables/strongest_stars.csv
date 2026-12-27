@@ -1,0 +1,14 @@
+star,kind,OIII5007_within_15arcmin_R,e_OIII5007_R,OIII4959_R,e_OIII4959_R,verdict
+GD 300,He-sdO,0.373,0.029,0.191,0.026,Clofine-N1
+PG 0952+518,He-sdO,0.431,0.035,0.188,0.027,Clofine-N3
+WDJ110845.05-152414.58,white dwarf,0.377,0.031,0.232,0.069,Clofine-N15
+GD 246,white dwarf,0.265,0.026,0.152,0.025,Clofine-N20
+WDJ160236.09+381950.48,white dwarf,0.239,0.024,0.039,0.026,Clofine-N22
+GALEX J16546+0318,He-sdO,0.316,0.036,0.097,0.033,Clofine-N25
+WDJ074507.53+144939.84,white dwarf,0.399,0.056,0.078,0.039,not counted: no ring shape
+FB 179,sdO,0.241,0.036,0.044,0.032,not counted: no ring shape
+PG 0906+597,sdO,0.176,0.028,0.027,0.026,"nebula PaElPos J0910.3+5930, found by others"
+SDSS J144621.33+120749.3,sdO,0.413,0.067,-0.078,0.050,not counted: 4959 missing
+PG 1555+489,He-sdO,0.128,0.022,-0.077,0.025,not counted: 4959 missing
+GD 1107,He-sdO,0.226,0.039,0.145,0.048,not counted: too weak
+PHL 497,white dwarf,0.192,0.037,0.029,0.031,Clofine-N21
