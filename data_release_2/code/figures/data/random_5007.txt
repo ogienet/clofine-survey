@@ -1,0 +1,2 @@
+# S/N of the 5007 A line at 99 random places, six shapes each (587 tests with 8 or more spectra inside): counts in bins of 0.5 from -5 to 5
+0 0 0 1 9 16 27 69 80 104 81 74 68 32 21 4 1 0 0 0
