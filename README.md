@@ -13,7 +13,7 @@ The Clofine Survey looks at things close to home. This repository holds two of i
 | Round | Data release | What it covers | Result |
 | --- | --- | --- | --- |
 | [The Clofine Survey I](https://www.alphaxiv.org/abs/2612.clofine-survey-i-lost-asteroids-impact-risk-list) | [1](data_release_1) | 196 asteroids of NASA's risk list of December 24, 2026 | 112 found, 59 in pictures from before their discovery. 69 possible impacts of 7 asteroids look ruled out in our two calculations |
-| [The Clofine Nebula Survey I](https://www.alphaxiv.org/abs/2612.clofine-nebula-survey-i-oxygen-glows-trail-gd-300) | [2](data_release_2) | Glows of doubly ionized oxygen in the Northern Sky Narrowband Survey, tested with DESI and Sloan spectra | 19 glows near hot stars, 15 of them seen in pictures and spectra. One is a trail behind the fast star GD 300 |
+| [The Clofine Nebula Survey I](https://www.alphaxiv.org/abs/2612.clofine-nebula-survey-i-oxygen-glows-trail-gd-300) | [2](data_release_2) | Glows of doubly ionized oxygen in the Northern Sky Narrowband Survey, tested with DESI and Sloan spectra | 19 glows near hot stars, 15 of them seen in pictures and spectra. One is a trail behind the fast star GD 300. Hendrik found this trail and one more of the glows independently |
 
 Only NASA (CNEOS, Sentry) and ESA (NEOCC) can take an impact off their lists.
 

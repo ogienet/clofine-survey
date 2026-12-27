@@ -6,6 +6,8 @@ Nineteen faint glows of doubly ionized oxygen near hot stars, among them a trail
 
 **Others came first.** Ten known nebulas that we measured for comparison are in `known_nebulas.csv`, each with the people who reported it. Please cite them for these, not us. Josh Ludan had measured the oxygen light around 1,163 hot stars in the same pictures before us (SkyDex, December 23, 2026).
 
+**Two of the 19 were found twice.** Hendrik (Ginandstocks on SkyDex) found the trail of GD 300 (N1) and the glow around KUV 03459+0037 (N3) on his own and [posted both](https://skydex.org/nine-nebulae-around-stars-hendrik) on December 27, 2026, at 7:28 UT, within minutes of the first version of our paper. Please cite him, too, for these two.
+
 ## How to cite
 
 - Paper: Peyton, J. 2026, [The Clofine Nebula Survey I: faint oxygen glows near hot stars, and a trail behind GD 300](https://www.alphaxiv.org/abs/2612.clofine-nebula-survey-i-oxygen-glows-trail-gd-300), alphaXiv.
@@ -39,6 +41,7 @@ Angles are in degrees (J2000) unless the name says otherwise. Brightness is in r
 | `star`, `gaia_dr3`, `star_ra_deg`, `star_dec_deg`, `star_type`, `star_T_K`, `type_from` | The star that may light the gas, and where its type comes from |
 | `parallax_mas`, `pmra_masyr`, `pmdec_masyr`, `distance_pc`, `speed_across_sky_kms` | From Gaia DR3 |
 | `offset_arcmin`, `angle_from_motion_deg` | From the star to the glow. 0 degrees is ahead of the star, 180 behind it |
+| `also_found_by` | Who else found the glow, independently |
 
 **`known_nebulas.csv`**, 10 rows: known nebulas measured in the same way, with `reported_first_by`.
 

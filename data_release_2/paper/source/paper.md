@@ -1,6 +1,6 @@
 # Abstract
 
-We looked for faint nebulas in the pictures of the Northern Sky Narrowband Survey, above all in the green light of doubly ionized oxygen. We tested the glows with public spectra of other targets in the same patch of sky, taken by DESI and the Sloan Digital Sky Survey. Where gas glows, its lines are left over in them. We list 19 glows that we did not find in any list of nebulas we searched. Fifteen show in the pictures and in the spectra. For two more the spectra give a hint, and two rest on the pictures alone. The most striking one is a trail. It starts at GD 300, a hot subdwarf star that crosses the sky at 342 km/s, and runs about 13 arcminutes back along the way the star came. We think it is gas that the star ionized in passing. Dupree and Raymond described such “fossil Strömgren trails” in 1983. Six bright round patches in the oxygen pictures left nothing in the spectra and are false. All 19 glows are candidates. We cannot tell which are interstellar gas and which are old nebulas thrown off by their stars. An AI model ran the search and drafted this paper, and no professional astronomer has reviewed the work yet.
+We looked for faint nebulas in the pictures of the Northern Sky Narrowband Survey, above all in the green light of doubly ionized oxygen. We tested the glows with public spectra of other targets in the same patch of sky, taken by DESI and the Sloan Digital Sky Survey. Where gas glows, its lines are left over in them. We list 19 glows that we did not find in any list of nebulas we searched. Fifteen show in the pictures and in the spectra. For two more the spectra give a hint, and two rest on the pictures alone. The most striking one is a trail. It starts at GD 300, a hot subdwarf star that crosses the sky at 342 km/s, and runs about 13 arcminutes back along the way the star came. We think it is gas that the star ionized in passing. Dupree and Raymond described such “fossil Strömgren trails” in 1983. Six bright round patches in the oxygen pictures left nothing in the spectra and are false. Hendrik found two of the 19, the trail and the glow around the white dwarf KUV 03459+0037, independently and posted them on the same night. All 19 glows are candidates. We cannot tell which are interstellar gas and which are old nebulas thrown off by their stars. An AI model ran the search and drafted this paper, and no professional astronomer has reviewed the work yet.
 
 # 1. Why it matters
 
@@ -42,7 +42,7 @@ A star that moves fast through thin gas ionizes it and is gone before the gas ha
 
 The width is harder to explain. Only 3 percent of the photons of such a black body are hard enough to make doubly ionized oxygen. Still, if nothing else absorbed them, they could do so out to about 3 parsecs on each side of the way, and the glow is only 1.3 parsecs wide in all. The star may give off fewer hard photons than a black body, or the gas may be patchy. Hydrogen should be ionized in a strip about 5 parsecs, or half a degree, wide. Our data are too noisy to show whether it is.
 
-It is not the first trail of its kind. Frew et al. (2010) saw a tail of hydrogen light 18 arcminutes long behind the hot subdwarf PHL 932, opposite to its motion, and explained it in the same way. Two planetary nebulas have trails, too: HFG1 (Boumis et al. 2009) and the one of Sainty et al. (2026). The trail of GD 300 is the first of a hot subdwarf that we know of in the light of doubly ionized oxygen. Its star is also much faster than PHL 932.
+It is not the first trail of its kind. Frew et al. (2010) saw a tail of hydrogen light 18 arcminutes long behind the hot subdwarf PHL 932, opposite to its motion, and explained it in the same way. Two planetary nebulas have trails, too: HFG1 (Boumis et al. 2009) and the one of Sainty et al. (2026). The trail of GD 300 is the first of a hot subdwarf that we know of in the light of doubly ionized oxygen. Its star is also much faster than PHL 932. Hendrik (2026) found the same trail at the same time as we did (Section 7).
 
 Such trails seem to be rare, or rarely bright enough. We looked for the 5007 Å line behind 125 fast blue stars, most of them moving at 100 to 250 km/s across the sky. The strip was 20 arcminutes long and 8 wide. Only GD 300 has a clear trail. Two others show light because they stand in round nebulas that were known before, NGC 6210 and Fr 2-10. For 121 of the 125 we can exclude a trail as bright as that of GD 300.
 
@@ -52,7 +52,7 @@ Such trails seem to be rare, or rarely bright enough. We looked for the 5007 Å 
 
 Table 1 lists the glows and Table 2 the stars that may light them. Figure 2 shows them all. In the mean spectrum of the 15 glows that show in the spectra, the lines of a thin, hot gas stand out: [O II], Hβ, [O III], Hα, [N II] and [S II] (Figure 4a).
 
-Table: **Table 1.** The glows. Places are the centers, for J2000. Size is the full width at half height. “Picture” is the peak in the NSNS picture and “5007 Å” and “4959 Å” the height of the same shape in the spectra, all in rayleighs. “Spectra” counts those in the bright half of the glow. Errors are as fitted. For the real scatter multiply them by 1.2 (5007 Å) and 1.3 (4959 Å).
+Table: **Table 1.** The glows. Hendrik (2026) found N1 and N3 independently. Places are the centers, for J2000. Size is the full width at half height. “Picture” is the peak in the NSNS picture and “5007 Å” and “4959 Å” the height of the same shape in the spectra, all in rayleighs. “Spectra” counts those in the bright half of the glow. Errors are as fitted. For the real scatter multiply them by 1.2 (5007 Å) and 1.3 (4959 Å).
 
 @TABLE1@
 
@@ -86,6 +86,8 @@ Some of them deserve a word.
 
 Our search found many known nebulas again. We measured ten of them in the same way (Table 3). The credit for them belongs to those named there. One lesson is worth telling. LB 2 was on our own list until a last web search. Peter Goodhew had photographed its nebula for more than 100 hours in April and May 2026 and shows it on his website. The star is in the HASH database, but the nebula was in no list that we had.
 
+Two of our glows were found twice in one night. On December 27, 2026, at 7:28 UT, within minutes of the first version of this paper, an entry by Hendrik appeared on SkyDex (Hendrik 2026). It holds the trail of GD 300 and the glow around KUV 03459+0037. He had found both on his own, in the same pictures, and had tested them with Sloan spectra of other targets as we did. He sees the 5007 Å line of the trail at 8.3 times its error, and we see it at 12.7 times with the DESI spectra added. He gives the glow around KUV 03459+0037 a width of about 20 arcminutes. Ours is 23 by 20. He gives the trail a length of about 22 arcminutes, and we can follow it for 13 in the spectra. That two people came upon the same trail on their own makes it more likely to be real.
+
 We compared our glows with the HASH database of planetary nebulas (Parker et al. 2016), the lists of planetarynebulae.net, catalogs of emission regions, supernova remnants and galaxies, and the open index SkyDex (December 27, 2026). HASH has entries for six of our stars, none of them with a nebula. It lists KUV 03459+0037, PG 2131+066 and FBS 1215+628 as white dwarfs. PG 0823+546 and PG 1123+189 are candidates there, from a list of about 200 hot stars in the thesis of Frew (2008), and so is the star of N11 (HASH 33889), all without a real size. Pa 156, inside N5, was named above.
 
 Table: **Table 3.** Known nebulas, measured in the same way. Brightness is in rayleighs.
@@ -112,9 +114,13 @@ Clofine Survey Data Release 2 goes with this paper. It is at [github.com/ogienet
 
 Jason Peyton, an amateur astronomer, started the Clofine Survey, asked for this search and set its goals. Claude, an AI model made by Anthropic, ran the search, looked at the pictures, did the measuring, wrote the programs, made the figures and drafted this text. No professional astronomer has reviewed the work yet, and it needs that review before anyone relies on it.
 
+# Changes in version 2
+
+December 27, 2026: Hendrik gets credit for two of the 19 glows, which he found independently (abstract, Table 1, Sections 4 and 7). No number has changed.
+
 # Thanks
 
-We thank Stefan Ziegenbalg, whose survey made this work possible, and the amateur astronomers who find and photograph faint nebulas. We thank Josh Ludan and Craig Vander Galien for sharing their own finds in the open.
+We thank Stefan Ziegenbalg, whose survey made this work possible, and the amateur astronomers who find and photograph faint nebulas. We thank Josh Ludan, Craig Vander Galien and Hendrik for sharing their own finds in the open.
 
 The NSNS pictures were read as HiPS maps from the CDS, Strasbourg. This research has used the VizieR catalog access tool of the CDS, data from the ESA mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC), and data of the NASA satellite GALEX.
 
@@ -140,9 +146,10 @@ Funding for the Sloan Digital Sky Survey IV has been provided by the Alfred P. S
 - Gentile Fusillo, N. P., Tremblay, P.-E., Cukanovaite, E., et al. 2021, A catalogue of white dwarfs in Gaia EDR3, MNRAS, 508, 3877
 - Gianninas, A., Bergeron, P., & Ruiz, M. T. 2011, A Spectroscopic Survey and Analysis of Bright, Hydrogen-rich White Dwarfs, ApJ, 743, 138
 - Goodhew, P. 2026, LB 2. [imagingdeepspace.com](https://www.imagingdeepspace.com/lb2)
+- Hendrik (Ginandstocks on SkyDex) 2026, Nebula around a fast, dusty star in Pavo, and gas or dust around eight more stars, SkyDex, December 27, 2026. [skydex.org](https://skydex.org/nine-nebulae-around-stars-hendrik)
 - Hewett, P. C., Irwin, M. J., Skillman, E. D., et al. 2003, Serendipity and the SDSS: Discovery of the Largest Known Planetary Nebula on the Sky, ApJ. [arXiv:astro-ph/0311087](https://arxiv.org/abs/astro-ph/0311087)
 - Kepler, S. O., Pelisoli, I., Koester, D., et al. 2016, New white dwarf stars in the Sloan Digital Sky Survey Data Release 12, MNRAS, 455, 3413
-- Ludan, J. 2026, Five very hot stars in faint oxygen glows (PG 0046+078 and four more), SkyDex, December 23, 2026
+- Ludan, J. 2026, Five very hot stars in faint oxygen glows (PG 0046+078 and four more), SkyDex, December 23, 2026. [skydex.org](https://skydex.org/five-hot-stars-oxygen-glows)
 - Manuel, J. A., Jones, D., Santander-García, M., & Reindl, N. 2026, Ancient ‘ghost’ planetary nebulae discovered with amateur telescopes, A&A. [arXiv:2604.20280](https://arxiv.org/abs/2604.20280)
 - McCullough, P. R., & Benjamin, R. A. 2001, A Straight and Narrow Ionized Filament, AJ. [arXiv:astro-ph/0105370](https://arxiv.org/abs/astro-ph/0105370)
 - Merc, J., Jones, D., Escorza, A., et al. 2026, K 1-6 is a photoionised ISM nebula shaped by a fast-moving hot white dwarf in a triple system. [arXiv:2607.12850](https://arxiv.org/abs/2607.12850)
@@ -156,7 +163,7 @@ Funding for the Sloan Digital Sky Survey IV has been provided by the Alfred P. S
 - Reynolds, R. J., Chaudhary, V., Madsen, G. J., & Haffner, L. M. 2005, Unresolved Hα Enhancements at High Galactic Latitude in the WHAM Sky Survey Maps, AJ, 129, 927. [arXiv:astro-ph/0411120](https://arxiv.org/abs/astro-ph/0411120)
 - Sainty, Y., et al. 2026, An Apparent 27′ Diameter Planetary Nebula with a 14′ Long Emission Trail. [arXiv:2612.34184](https://arxiv.org/abs/2612.34184)
 - Storey, P. J., & Zeippen, C. J. 2000, Theoretical values for the [O III] 5007/4959 line-intensity ratio and homologous cases, MNRAS, 312, 813
-- Vander Galien, C. 2026, Two oxygen glows near a white dwarf and V1084 Her, SkyDex, December 24, 2026
+- Vander Galien, C. 2026, Two oxygen glows near a white dwarf and V1084 Her, SkyDex, December 24, 2026. [skydex.org](https://skydex.org/two-oxygen-glows)
 - Werner, K., Bagschik, K., Rauch, T., & Napiwotzki, R. 1997, A Search for Planetary Nebulae around Hot White Dwarfs, IAU Symposium 180, 393
 - Werner, K., Reindl, N., Löbling, L., et al. 2020, An extremely hot white dwarf with a rapidly rotating K-type subgiant companion: UCAC2 46706450, A&A. [arXiv:2009.02968](https://arxiv.org/abs/2009.02968)
 - Yuan, H., & Liu, X. 2013, Hunting for Extremely Faint Planetary Nebulae in the SDSS Spectroscopic Database, MNRAS. [arXiv:1308.5068](https://arxiv.org/abs/1308.5068)
