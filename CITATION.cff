@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite the paper and this repository. Where somebody else reported a find first, please cite them."
+title: "The Clofine Survey: lost asteroids of the impact-risk list"
+abstract: "Tables, figures, paper and programs of a search for lost asteroids of NASA's impact-risk list in archival Dark Energy Camera pictures. None of the finds is confirmed. Claude, an AI model made by Anthropic, ran the search and wrote the code and the texts."
+type: dataset
+authors:
+  - family-names: Peyton
+    given-names: Jason
+    orcid: "https://orcid.org/0009-0000-3123-2144"
+    affiliation: "Independent Researcher, Long Beach, California"
+license: CC-BY-4.0
+date-released: 2026-12-26
+keywords:
+  - near-Earth asteroids
+  - precovery
+  - impact monitoring
+  - Dark Energy Camera

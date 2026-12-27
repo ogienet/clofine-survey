@@ -1,0 +1,31 @@
+# The Clofine Survey: lost asteroids of the impact-risk list
+
+The Clofine Survey looks at things close to home. This repository holds its search for lost near-Earth asteroids of NASA's impact-risk list in archival pictures of the Dark Energy Camera: tables, figures, paper and programs.
+
+**Every find is a candidate. No professional astronomer has reviewed any of it yet.** Nothing has been sent to the Minor Planet Center. The paper has not been peer reviewed.
+
+**Others were first for some of the finds.** Craig Vander Galien sent five of them (2021 LL6, 2021 XC2, 2023 TQ3, 2023 XT20 and 2024 GO) to the Minor Planet Center on December 15 and 16, 2026, before we started (Zenodo record 25270138). The column `reported_first_by` names him. Please cite him for these, not us.
+
+**Who did what.** Jason Peyton, an amateur astronomer, started the Clofine Survey and set its goals. Claude, an AI model made by Anthropic, ran the search, looked at the pictures, wrote the programs and drafted the texts. If you find a mistake, please write to Jason Peyton, ogiebo@gmail.com (ORCID [0009-0000-3123-2144](https://orcid.org/0009-0000-3123-2144)).
+
+## The rounds
+
+| Round | Data release | What it covers | Result |
+| --- | --- | --- | --- |
+| The Clofine Survey I | 1 | 196 asteroids of NASA's risk list of December 24, 2026 | 112 found, 59 in pictures from before their discovery. 69 possible impacts of 7 asteroids look ruled out in our two calculations |
+
+Only NASA (CNEOS, Sentry) and ESA (NEOCC) can take an impact off their lists.
+
+## Releases
+
+| Release | Date | Changes |
+| --- | --- | --- |
+| Data Release 1 | December 26, 2026 | First version |
+
+## Sources
+
+NASA/JPL CNEOS Sentry and Small-Body Database; the Minor Planet Center; the Astro Data Archive at NSF NOIRLab (Dark Energy Camera); Gaia. The paper carries the acknowledgments that NOIRLab asks for.
+
+## License
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for the lists, fits, figures, texts and programs. You may use and share them if you credit the Clofine Survey (Jason Peyton) and link to the paper. The measurements come from public archives and services, which ask for their own credit.
