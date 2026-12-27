@@ -1,0 +1,5 @@
+half,ring_from_arcmin,ring_to_arcmin,OIII5007_R,e_OIII5007_R,model_moving_star_R
+ahead of the star,1,15,0.268,0.037,0.21
+behind the star,1,15,0.367,0.029,0.36
+ahead of the star,15,33,0.041,0.021,0.01
+behind the star,15,33,0.109,0.026,0.10

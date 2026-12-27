@@ -1,7 +1,7 @@
 list_entry,on_his_list_since,constellation,ra_deg,dec_deg,gal_l_deg,gal_b_deg,length_arcmin,width_arcmin,direction_of_length_deg,picture_OIII_R,e_picture_OIII_R,picture_Halpha_R,e_picture_Halpha_R,picture_SII_R,e_picture_SII_R,star,list
 O100.8 (ZieSaiDW 1),2025-05-22,Cepheus,312.450,64.940,100.71,13.12,12.0,12.0,,0.942,0.070,1.365,0.245,0.110,0.120,Gaia DR3 2197568743407319552,https://simg.de/catalog/
 H088.8,2024-10-25,Draco,279.460,59.290,88.78,24.77,6.6,6.0,0,0.154,0.043,4.760,0.168,1.793,0.102,HS 1837+5913,https://simg.de/catalog/
-H118.8,2024-10-24,Cepheus,303.000,86.030,118.80,25.70,26.0,9.0,66,0.864,0.024,0.906,0.154,0.070,0.090,WDJ201351.52+860337.90 (our addition),https://simg.de/catalog/
+H118.8,2024-10-24,Draco,303.000,86.030,118.80,25.70,26.0,9.0,66,0.864,0.024,0.906,0.154,0.070,0.090,WDJ201351.52+860337.90 (our addition),https://simg.de/catalog/
 O083.6,2025-05-22,Cygnus,298.210,49.820,83.55,11.32,24.0,4.0,105,1.839,0.089,2.792,0.422,1.631,0.222,O11J195304+494934,https://simg.de/catalog/
 H176.4,2024-10-27,Taurus,64.545,18.525,176.42,-22.23,6.4,5.6,0,3.512,0.102,9.773,0.355,4.070,0.133,"Gaia DR3 47734472686420352, at its bright rim",https://simg.de/catalog/
 O111.9 (before: H112.0),2023-02-05,Cassiopeia,355.250,51.930,112.03,-9.44,24.0,22.0,0,1.374,0.046,0.270,0.490,0.480,0.250,,https://simg.de/catalog/

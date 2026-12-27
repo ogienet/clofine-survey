@@ -10,5 +10,5 @@ FB 179,sdO,0.241,0.036,0.044,0.032,not counted: no ring shape
 PG 0906+597,sdO,0.176,0.028,0.027,0.026,"nebula PaElPos J0910.3+5930, found by others"
 SDSS J144621.33+120749.3,sdO,0.413,0.067,-0.078,0.050,not counted: 4959 missing
 PG 1555+489,He-sdO,0.128,0.022,-0.077,0.025,not counted: 4959 missing
-GD 1107,He-sdO,0.226,0.039,0.145,0.048,not counted: too weak
-PHL 497,white dwarf,0.192,0.037,0.029,0.031,Clofine-N21
+GD 1107,He-sdO,0.226,0.039,0.145,0.048,not counted: 0.19 +- 0.06 with all 221 spectra within 15 arcminutes
+PHL 497,white dwarf,0.192,0.037,0.029,0.031,Clofine-N21: 0.19 +- 0.02 with all 541 spectra within 15 arcminutes
