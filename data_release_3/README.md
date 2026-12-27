@@ -4,7 +4,7 @@ December 27, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 Twenty-two more faint glows, Clofine-N20 to Clofine-N41. Five of them (N20 to N23 and N25) were found as oxygen light around hot stars in public DESI and Sloan spectra of other objects, one of them around the white dwarf GD 246, only 75 parsecs away. The other 17 come from a search of all pictures of the Northern Sky Narrowband Survey. **Every glow is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude by Anthropic, ran the search, wrote the programs and drafted the texts. Jason Peyton, an amateur astronomer, started the survey, asked for this search and set its goals.
 
-The paper, *The Clofine Nebula Survey II: oxygen light around the white dwarf GD 246, a nebula at a probable triple star, and 20 more faint glows*, is in the folder `paper`.
+The paper, *The Clofine Nebula Survey II: oxygen light around the white dwarf GD 246, a nebula at a probable triple star, and 20 more faint glows*, is on [alphaXiv](https://www.alphaxiv.org/abs/2612.clofine-nebula-survey-ii-oxygen-light-gd-246) and in the folder `paper`.
 
 ## The 22 glows
 
