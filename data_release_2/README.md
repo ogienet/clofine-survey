@@ -1,10 +1,10 @@
 # Clofine Survey, Data Release 2: the Clofine Nebula Survey I
 
-December 26, 2026. Credits last changed on December 27, 2026 (version 3 of the paper). Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
+December 26, 2026. Credits last changed on December 27, 2026 (versions 3 and 4 of the paper). Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gmail.com.
 
 Nineteen faint glows of doubly ionized oxygen near hot stars, among them a trail of glowing gas behind the fast hot subdwarf GD 300. Fifteen show in the pictures of the Northern Sky Narrowband Survey and in public DESI and Sloan spectra of other targets. For two more the spectra give a hint, and two rest on the pictures alone. **Every glow is a candidate. No professional astronomer has reviewed any of it yet.** An AI model, Claude by Anthropic, ran the search, wrote the programs and drafted the paper. Jason Peyton, an amateur astronomer, started the survey and set its goals.
 
-**Stefan Ziegenbalg found eight of the 19 before us.** He took the pictures, and he keeps a list of the nebulas in them that he found in no catalog, at [simg.de/catalog](https://simg.de/catalog/). It holds N1 (his O163.8, with GD 300 as a possible source) and N12 (H130.9) since October 24, 2024, and N2 (O179.5), N3 (O187.1), N4 (O092.7), N10 (O110.1), N16 (O204.5) and N18 (O084.4) since May 22, 2025. We did not know of the list when we published versions 1 and 2 of the paper. Please cite him for these eight.
+**Stefan Ziegenbalg found eight of the 19 before us.** He took the pictures, and he keeps a list of the nebulas in them that he found in no catalog, at [simg.de/catalog](https://simg.de/catalog/). It holds N1 (his O163.8, with GD 300 as a possible source) and N12 (H130.9) since October 24, 2024, and N2 (O179.5), N3 (O187.1), N4 (O092.7), N10 (O110.1), N16 (O204.5) and N18 (O084.4) since May 22, 2025. We had overlooked the list in versions 1 and 2 of the paper. Please cite him for these eight.
 
 **Others came first for the comparison nebulas.** Ten known nebulas that we measured for comparison are in `known_nebulas.csv`, each with the people who reported it. Please cite them for these, not us. Josh Ludan had measured the oxygen light around 1,163 hot stars in the same pictures before us (SkyDex, December 23, 2026).
 
