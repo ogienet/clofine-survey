@@ -12,7 +12,7 @@ The Clofine Survey looks at things close to home. This repository holds its sear
 
 | Round | Data release | What it covers | Result |
 | --- | --- | --- | --- |
-| The Clofine Survey I | 1 | 196 asteroids of NASA's risk list of December 24, 2026 | 112 found, 59 in pictures from before their discovery. 69 possible impacts of 7 asteroids look ruled out in our two calculations |
+| [The Clofine Survey I](https://www.alphaxiv.org/abs/2612.clofine-survey-i-lost-asteroids-impact-risk-list) | [1](data_release_1) | 196 asteroids of NASA's risk list of December 24, 2026 | 112 found, 59 in pictures from before their discovery. 69 possible impacts of 7 asteroids look ruled out in our two calculations |
 
 Only NASA (CNEOS, Sentry) and ESA (NEOCC) can take an impact off their lists.
 

@@ -15,3 +15,14 @@ keywords:
   - precovery
   - impact monitoring
   - Dark Energy Camera
+repository-code: "https://github.com/ogienet/clofine-survey"
+preferred-citation:
+  type: article
+  title: "The Clofine Survey I: lost asteroids of the impact-risk list in archival Dark Energy Camera pictures"
+  authors:
+    - family-names: Peyton
+      given-names: Jason
+      orcid: "https://orcid.org/0009-0000-3123-2144"
+  year: 2026
+  journal: "alphaXiv"
+  url: "https://www.alphaxiv.org/abs/2612.clofine-survey-i-lost-asteroids-impact-risk-list"

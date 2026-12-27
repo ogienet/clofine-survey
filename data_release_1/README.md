@@ -8,8 +8,8 @@ Version 1, December 26, 2026. Jason Peyton, ORCID 0009-0000-3123-2144, ogiebo@gm
 
 ## How to cite
 
-- Paper: Peyton, J. 2026, The Clofine Survey I: lost asteroids of the impact-risk list in archival Dark Energy Camera pictures.
-- Data: Peyton, J. 2026, Clofine Survey, Data Release 1.
+- Paper: Peyton, J. 2026, [The Clofine Survey I: lost asteroids of the impact-risk list in archival Dark Energy Camera pictures](https://www.alphaxiv.org/abs/2612.clofine-survey-i-lost-asteroids-impact-risk-list), alphaXiv.
+- Data: Peyton, J. 2026, Clofine Survey, Data Release 1. https://github.com/ogienet/clofine-survey
 
 ## What is in here
 
